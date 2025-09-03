@@ -1,0 +1,47 @@
+<br><br><br><br>
+    <div class="containeralooma" id="contact">
+        <section class="boxalooma">
+        <div class="row">
+            <div class="col-12">
+                <h2 class="template4 h2alooma" style="margin-left: 400px; font-size: larger; font-family: Verdana, Geneva, Tahoma, sans-serif;">Frequently Asked Questions</h2>
+                <h4 class="template4 palooma" style="font-size:medium;">What does your name, X & L, stand for?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">It stands for our core philosophy. The "X" represents the X-factor, the unknown variables and challenges of any project. The "L" stands for Logistics. Our job is to provide the professional logistics to help you control the X-factor.</p>
+                <h4 class="template4 palooma" style="font-size:large;">Why do you require a special 10-yard dumpster for concrete?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">This is purely a matter of safety and road law. Concrete, brick, and dirt are incredibly heavy. A 10 yard roll off dumpster filled with concrete is at the maximum legal weight our trucks can carry. Filling a larger bin with these materials would make it dangerously overweight and illegal to transport.</p>
+                <h4 class="template4 palooma" style="font-size:large;">What happens if I fill my dumpster before the rental period is over?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">No problem at all. That just means your project is moving fast. Give us a call, and we can schedule a "swap-out," where we pick up your full container and deliver a fresh empty one, often on the same service call.</p>
+                <h4 class="template4 palooma" style="font-size:large;">Can I put old appliances like a refrigerator or stove in the dumpster?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Yes, you can. Most household appliances are acceptable. However, any appliance that contains Freon, like a refrigerator or an air conditioner, must have the Freon professionally drained and tagged by a certified technician before it can be placed in the roll off bin.</p>
+                <h4 class="template4 palooma" style="font-size:large;">What is the most common mistake people make when ordering a dumpster?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Underestimating the amount of debris they have. Junk has a way of expanding when you pull it out of a space. If you are on the fence between two roll off dumpster sizes, choosing the larger one is almost always the more cost-effective decision in the long run.</p>
+                <div class="callalooma mx-auto"><a href="tel:203-547-7583">Click Here To Call Us (203) 547-7583</a></div>
+            </div>
+        </div>
+        </section>
+    </div>
+
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">States In USA</h2>
+        <div class="row">
+            aloomaidallfotter
+        </div>
+        </section>
+    </div>
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">Most popular cities we serve</h2>
+        <div class="row">
+            aloomaidallfottecity
+        </div>
+        </section>
+    </div>
